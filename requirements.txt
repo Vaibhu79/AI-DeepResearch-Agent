@@ -1,0 +1,48 @@
+
+# ==========================================
+# Multi-Agent AI Research System
+# ==========================================
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+
+# Groq AI Integration
+langchain-groq
+
+# Mistral AI Integration
+langchain-mistralai
+
+# Agent Framework (ReAct Agent)
+langgraph
+
+# LCEL - Runnable Pipelines
+# Included in langchain-core
+
+# Web Search Tool - Tavily
+tavily-python
+langchain-tavily
+
+# Web Scraping Tool - BeautifulSoup
+beautifulsoup4
+lxml
+requests
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
+
+# HTTP Requests
+httpx
+
+# Async and Retry Support
+tenacity
+
+# Rich Console Output
+rich
+
+# Streamlit Web UI
+streamlit
